@@ -1,6 +1,12 @@
-from fastapi import FastAPI
+from fastapi import APIRouter, FastAPI
+
+from app.modules.user.router import router as user_router
+
+router = APIRouter()
 
 app = FastAPI(title="Flight System Test")
+
+app.include_router(user_router, tags=["Users"])
 
 
 @app.get("/")

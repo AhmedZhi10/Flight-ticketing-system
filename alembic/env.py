@@ -10,6 +10,7 @@ from app.core.database import Base
 
 config = context.config
 
+
 config.set_main_option("sqlalchemy.url", settings.SQLALCHEMY_DATABASE_URI)
 
 if config.config_file_name is not None:
