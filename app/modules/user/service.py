@@ -13,7 +13,7 @@ from app.core.database import get_db as get_async_session
 
 from .model import User
 
-# 1. Transport & Strategy (اللي ظبطناهم إمبارح)
+# 1. Transport & Strategy 
 bearer_transport = BearerTransport(tokenUrl="auth/jwt/login")
 
 
